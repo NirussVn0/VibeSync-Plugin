@@ -1,0 +1,19 @@
+name: SabiSync
+version: ${project.version}
+main: com.sabisync.SabiSyncPlugin
+api-version: 1.21
+authors: [Sabi Of Vibe Lab]
+description: A synchronization plugin for Spigot, Paper, and Purpur (1.21+). Syncs health, inventory, and more.
+
+commands:
+  sabisync:
+    description: Main command for SabiSync
+    aliases: [ss]
+    usage: /<command> [args]
+    permission: sabisync.admin
+    permission-message: You do not have permission to use this command.
+
+permissions:
+  sabisync.admin:
+    description: Allows full access to SabiSync commands.
+    default: op
